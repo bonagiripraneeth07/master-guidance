@@ -1,0 +1,130 @@
+.user-info-container {
+    padding: 20px;
+    min-height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #b0b0b0;
+    border-radius: 15px;
+}
+
+.user-info-card {
+    background: rgb(28, 28, 28);
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    gap: 2.5rem;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    max-width: 600px;
+    width: 100%;
+}
+
+.user-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.avatar-container {
+    flex-shrink: 0;
+}
+
+.user-avatar {
+    border: 3px solid #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.user-avatar:hover {
+    transform: scale(1.05);
+}
+
+.user-details {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-name {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    color: #333;
+    font-weight: 600;
+}
+
+.user-bio {
+    margin: 0;
+    color: #666;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.questions-container {
+    width: 100%;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .question-card {
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: box-shadow 0.3s ease;
+  }
+
+  .question-card:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+  }
+
+  .question-title {
+    color: #333;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 10px;
+  }
+
+  .question-details {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: #666;
+  }
+
+  .question-details strong {
+    color: #444;
+    margin-right: 8px;
+  }
+
+  .github-link {
+    color: #0066cc;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .github-link:hover {
+    color: #004080;
+    text-decoration: underline;
+  }
+
+  .no-link {
+    color: #888;
+    font-style: italic;
+  }
+
+@media (max-width: 480px) {
+    .user-info-card {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .avatar-container {
+        margin-bottom: 10px;
+    }
+}
